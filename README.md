@@ -12,4 +12,4 @@
 ### **Management**
 [Jira Board](https://mydomain1234.atlassian.net/jira/software/projects/DD/boards/2?filter=&groupBy=none&atlOrigin=eyJpIjoiZTJiMTBhY2U2YjRhNGM5NGEzYmE3NGY0YjQ3ZGVkYzEiLCJwIjoiaiJ9)
 
-[Samenwerkingsplan]https://hrnl-my.sharepoint.com/:w:/r/personal/1145456_hr_nl/Documents/Microsoft%20Teams%20Chat%20Files/samenwerk_plan.docx?d=w95e930bf723e4a169d17754f18ffd9fa&csf=1&web=1&e=GBASSi
+[Samenwerkingsplan](https://hrnl-my.sharepoint.com/:w:/r/personal/1145456_hr_nl/Documents/Microsoft%20Teams%20Chat%20Files/samenwerk_plan.docx?d=w95e930bf723e4a169d17754f18ffd9fa&csf=1&web=1&e=GBASSi)
